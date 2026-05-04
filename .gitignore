@@ -1,18 +1,35 @@
-# This .gitignore is appropriate for repositories deployed to GitHub Pages and using
-# a Gemfile as specified at https://github.com/github/pages-gem#conventional
+# eclipse
+bin
+*.launch
+.settings
+.metadata
+.classpath
+.project
 
-# Basic Jekyll gitignores (synchronize to Jekyll.gitignore)
-_site/
-.sass-cache/
-.jekyll-cache/
-.jekyll-metadata
+# idea
+out
+*.ipr
+*.iws
+*.iml
+.idea
 
-# Additional Ruby/bundler ignore for when you run: bundle install
-/vendor
+# gradle
+build
+.gradle
+.gradle-user
 
-# Specific ignore for GitHub Pages
-# GitHub Pages will always use its own deployed version of pages-gem
-# This means GitHub Pages will NOT use your Gemfile.lock and therefore it is
-# counterproductive to check this file into the repository.
-# Details at https://github.com/github/pages-gem/issues/768
-Gemfile.lock
+# minecraft run folder
+run
+
+# logs/crash reports
+logs
+crash-reports
+
+# forge/mdk files
+forge-*.zip
+forge*changelog.txt
+
+# system
+.DS_Store
+Thumbs.db
+
